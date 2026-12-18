@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-labelledby="title">
+<title id="title">04 Connect</title>
+
+<rect x="0.75" y="0.75" width="998.5" height="62.5" rx="10" fill="#0A1729" stroke="#264665" stroke-width="1.5"/>
+<path d="M 15 15 V 49" stroke="#3B91EB" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="32" y="40" fill="#79B9FF" font-size="19" font-weight="700" letter-spacing="1">04</text>
+  <path d="M 74 19 V 45" stroke="#264665" stroke-width="1.5"/>
+  <text x="91" y="42" fill="#EAF4FF" font-size="27" font-weight="700">Connect</text>
+  <text x="972" y="38" text-anchor="end" fill="#A5BED7" font-size="12" font-weight="600" letter-spacing="1.7">CONTACT</text>
+</g>
+
+</svg>
