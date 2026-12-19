@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v6-dark.svg" />
-  <img src="./assets/hero-v6-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v7-dark.svg" />
+  <img src="./assets/hero-v7-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
 </picture>
 
 <br />
@@ -24,6 +24,11 @@
 I'm **Manish**, a first-year B.Tech Chemical Engineering student at **NIT Hamirpur**. I'm interested in AI/ML and LLM applications, full-stack development, open source and software engineering.
 
 I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and software engineering. My current projects are **Trakify** for academic attendance and timetables, **Teachify** as an AI Learning Studio, and **PET.exe**, a desktop AI companion.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-v7-dark.svg" />
+  <img src="./assets/projects-v7-light.svg" alt="Current projects: Trakify, Teachify and PET.exe" width="100%" />
+</picture>
 
 <br />
 
