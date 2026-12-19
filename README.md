@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v3-dark.svg" />
+  <img src="./assets/hero-v3-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
 </picture>
 
 <br />
@@ -17,8 +17,8 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-01-dark.svg" />
-  <img src="./assets/heading-01-light.svg" alt="01 About" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-01-v3-dark.svg" />
+  <img src="./assets/heading-01-v3-light.svg" alt="01 About" width="100%" />
 </picture>
 
 I'm **Manish**, a first-year B.Tech Chemical Engineering student at **NIT Hamirpur**. I'm interested in AI/ML and LLM applications, full-stack development, open source and software engineering.
@@ -28,15 +28,15 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-02-dark.svg" />
-  <img src="./assets/heading-02-light.svg" alt="02 Toolkit" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-02-v3-dark.svg" />
+  <img src="./assets/heading-02-v3-light.svg" alt="02 Toolkit" width="100%" />
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
-  <img src="./assets/skills-light.svg" alt="Learning toolkit by category: C++, Python, AI/ML, LLM applications, full-stack development, data structures and algorithms, software engineering, open source" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v3-dark.svg" />
+  <img src="./assets/skills-v3-light.svg" alt="Learning toolkit by category: C++, Python, AI/ML, LLM applications, full-stack development, data structures and algorithms, software engineering, open source" width="100%" />
 </picture>
 
 </div>
@@ -44,8 +44,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-03-dark.svg" />
-  <img src="./assets/heading-03-light.svg" alt="03 Activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-03-v3-dark.svg" />
+  <img src="./assets/heading-03-v3-light.svg" alt="03 Activity" width="100%" />
 </picture>
 
 <div align="center">
@@ -84,8 +84,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-04-dark.svg" />
-  <img src="./assets/heading-04-light.svg" alt="04 Connect" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-04-v3-dark.svg" />
+  <img src="./assets/heading-04-v3-light.svg" alt="04 Connect" width="100%" />
 </picture>
 
 <div align="center">
@@ -93,16 +93,16 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <a href="https://github.com/Mandyalmanish87">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg" />
-  <img src="./assets/connect-github-light.svg" alt="GitHub" width="260" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-v3-dark.svg" />
+  <img src="./assets/connect-github-v3-light.svg" alt="GitHub" width="260" />
 </picture>
 
 </a>
 <a href="mailto:mandyalmanish87@gmail.com">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" />
-  <img src="./assets/connect-email-light.svg" alt="Email" width="260" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-v3-dark.svg" />
+  <img src="./assets/connect-email-v3-light.svg" alt="Email" width="260" />
 </picture>
 
 </a>
@@ -110,8 +110,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <img src="./assets/footer-light.svg" alt="Thanks for stopping by" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v3-dark.svg" />
+  <img src="./assets/footer-v3-light.svg" alt="Thanks for stopping by" width="100%" />
 </picture>
 
 </div>
