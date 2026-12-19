@@ -1,13 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-labelledby="title">
-<title id="title">01 About</title>
-
-<rect x="0.75" y="0.75" width="998.5" height="62.5" rx="10" fill="#0A1729" stroke="#264665" stroke-width="1.5"/>
-<path d="M 15 15 V 49" stroke="#3B91EB" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="title">
+<title id="title">01 ABOUT</title>
+<style>
+@keyframes drift { to { transform: rotate(360deg) } }
+@keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+@keyframes run { 0% { transform:translateX(0);opacity:0 } 12%,85% { opacity:1 } 100% { transform:translateX(865px);opacity:0 } }
+.orbit { transform-origin:978px 190px; animation:drift 32s linear infinite }
+.pulse { animation:pulse 3s ease-in-out infinite }
+.run { animation:run 5s ease-in-out infinite }
+@media (prefers-reduced-motion: reduce) { .orbit,.pulse,.run { animation:none } }
+</style>
+<defs><linearGradient id="line"><stop offset="0" stop-color="#4EA3F5"/><stop offset="1" stop-color="#4EA3F5" stop-opacity=".08"/></linearGradient></defs>
 <g font-family="Segoe UI,Arial,sans-serif">
-  <text x="32" y="40" fill="#79B9FF" font-size="19" font-weight="700" letter-spacing="1">01</text>
-  <path d="M 74 19 V 45" stroke="#264665" stroke-width="1.5"/>
-  <text x="91" y="42" fill="#EAF4FF" font-size="27" font-weight="700">About</text>
-  <text x="972" y="38" text-anchor="end" fill="#A5BED7" font-size="12" font-weight="600" letter-spacing="1.7">PROFILE</text>
+ <text x="16" y="57" font-size="43" font-weight="800" fill="none" stroke="#4EA3F5" stroke-width="1.5">01</text>
+ <circle cx="122" cy="42" r="4" fill="#4EA3F5"/>
+ <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#EAF4FF">ABOUT</text>
 </g>
-
+<text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#7899B9">who I am and what I build</text>
+<path d="M310 37H1190" stroke="url(#line)" stroke-width="1.6"/>
+<circle class="run" cx="312" cy="37" r="3.5" fill="#4EA3F5"/>
 </svg>

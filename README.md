@@ -5,6 +5,13 @@
   <img src="./assets/hero-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
 </picture>
 
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Learning+C%2B%2B+and+Python;Exploring+AI%2FML+and+LLM+apps;Building+full-stack+projects;Learning+software+engineering&amp;color=9CCBFA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Learning+C%2B%2B+and+Python;Exploring+AI%2FML+and+LLM+apps;Building+full-stack+projects;Learning+software+engineering&amp;color=1D5FA8" alt="Learning C++ and Python, exploring AI/ML and LLM apps, building full-stack projects" width="100%" />
+</picture>
+
 </div>
 
 <br />
@@ -16,13 +23,7 @@
 
 I'm **Manish**, a first-year B.Tech Chemical Engineering student at **NIT Hamirpur**. I'm interested in AI/ML and LLM applications, full-stack development, open source and software engineering.
 
-I'm learning C++, Python, data structures and algorithms, AI/ML and software engineering through projects.
-
-**Current projects**
-
-- **Trakify** — academic attendance and timetable platform.
-- **Teachify** — AI Learning Studio.
-- **PET.exe** — desktop AI companion.
+I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and software engineering. My current projects are **Trakify** for academic attendance and timetables, **Teachify** as an AI Learning Studio, and **PET.exe**, a desktop AI companion.
 
 <br />
 
@@ -31,10 +32,14 @@ I'm learning C++, Python, data structures and algorithms, AI/ML and software eng
   <img src="./assets/section-02-light.svg" alt="02 Toolkit" width="100%" />
 </picture>
 
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
-  <img src="./assets/skills-light.svg" alt="Learning C++ and Python, DSA and software engineering, exploring AI/ML and full-stack development" width="100%" />
+  <img src="./assets/skills-light.svg" alt="Learning toolkit by category: C++, Python, AI/ML, LLM applications, full-stack development, data structures and algorithms, software engineering, open source" width="100%" />
 </picture>
+
+</div>
 
 <br />
 
@@ -46,8 +51,8 @@ I'm learning C++, Python, data structures and algorithms, AI/ML and software eng
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;area=true&amp;hide_border=true&amp;bg_color=0A1729&amp;color=9CCBFA&amp;line=4EA3F5&amp;point=EAF4FF&amp;area_color=1D5FA8" />
-  <img src="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;area=true&amp;hide_border=true&amp;bg_color=FFFFFF&amp;color=1D5FA8&amp;line=3B8FE0&amp;point=0B2A4A&amp;area_color=BCD8F6" alt="GitHub contribution activity graph" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=0A1729&amp;color=9CCBFA&amp;title_color=EAF4FF&amp;line=4EA3F5&amp;point=EAF4FF&amp;area_color=1D5FA8" />
+  <img src="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=FFFFFF&amp;color=1D5FA8&amp;title_color=0B2A4A&amp;line=3B8FE0&amp;point=0B2A4A&amp;area_color=BCD8F6" alt="GitHub contribution activity graph" width="100%" />
 </picture>
 
 <br /><br />
@@ -74,8 +79,8 @@ I'm learning C++, Python, data structures and algorithms, AI/ML and software eng
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Mandyalmanish87&amp;hide_border=true&amp;background=0A1729&amp;ring=4EA3F5&amp;fire=7DB8F2&amp;currStreakNum=EAF4FF&amp;sideNums=EAF4FF&amp;currStreakLabel=9CCBFA&amp;sideLabels=8AA8C8&amp;dates=8AA8C8" />
-  <img src="https://streak-stats.demolab.com?user=Mandyalmanish87&amp;hide_border=true&amp;background=FFFFFF&amp;ring=3B8FE0&amp;fire=1D5FA8&amp;currStreakNum=0B2A4A&amp;sideNums=0B2A4A&amp;currStreakLabel=1D5FA8&amp;sideLabels=3A5F86&amp;dates=5B7FA6" alt="GitHub contribution streak" width="70%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=Mandyalmanish87&amp;background=0A1729&amp;border=1C3656&amp;stroke=1C3656&amp;ring=4EA3F5&amp;fire=7DB8F2&amp;currStreakNum=EAF4FF&amp;sideNums=EAF4FF&amp;currStreakLabel=9CCBFA&amp;sideLabels=8AA8C8&amp;dates=8AA8C8&amp;border_radius=16" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Mandyalmanish87&amp;background=FFFFFF&amp;border=CFE2F8&amp;stroke=CFE2F8&amp;ring=3B8FE0&amp;fire=1D5FA8&amp;currStreakNum=0B2A4A&amp;sideNums=0B2A4A&amp;currStreakLabel=1D5FA8&amp;sideLabels=3A5F86&amp;dates=5B7FA6&amp;border_radius=16" alt="GitHub contribution streak" width="70%" />
 </picture>
 
 </div>
@@ -93,7 +98,7 @@ I'm learning C++, Python, data structures and algorithms, AI/ML and software eng
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg" />
-  <img src="./assets/connect-github-light.svg" alt="GitHub" width="300" />
+  <img src="./assets/connect-github-light.svg" alt="GitHub" width="260" />
 </picture>
 
 </a>
@@ -101,9 +106,16 @@ I'm learning C++, Python, data structures and algorithms, AI/ML and software eng
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" />
-  <img src="./assets/connect-email-light.svg" alt="Email" width="300" />
+  <img src="./assets/connect-email-light.svg" alt="Email" width="260" />
 </picture>
 
 </a>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <img src="./assets/footer-light.svg" alt="Thanks for stopping by" width="100%" />
+</picture>
 
 </div>

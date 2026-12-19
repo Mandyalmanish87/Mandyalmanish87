@@ -1,11 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="64" viewBox="0 0 280 64" role="img" aria-labelledby="title">
 <title id="title">Connect via GitHub</title>
-
-<rect x="0.75" y="0.75" width="298.5" height="70.5" rx="12" fill="#0A1729" stroke="#264665" stroke-width="1.5"/>
-<g transform="translate(17 21)" fill="none" stroke="#79B9FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M 4 4 H 26 V 26 H 4 Z M 10 10 L 6 15 L 10 20 M 20 10 L 24 15 L 20 20"/></g>
-<g font-family="Segoe UI,Arial,sans-serif">
-  <text x="61" y="31" fill="#EAF4FF" font-size="19" font-weight="700">GitHub</text>
-  <text x="61" y="52" fill="#A5BED7" font-size="13">@Mandyalmanish87</text>
-</g>
-
+<style>
+@keyframes drift { to { transform: rotate(360deg) } }
+@keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+@keyframes run { 0% { transform:translateX(0);opacity:0 } 12%,85% { opacity:1 } 100% { transform:translateX(865px);opacity:0 } }
+.orbit { transform-origin:978px 190px; animation:drift 32s linear infinite }
+.pulse { animation:pulse 3s ease-in-out infinite }
+.run { animation:run 5s ease-in-out infinite }
+@media (prefers-reduced-motion: reduce) { .orbit,.pulse,.run { animation:none } }
+</style>
+<defs><linearGradient id="b"><stop offset="0" stop-color="#102037"/><stop offset="1" stop-color="#102540"/></linearGradient></defs>
+<rect x="1" y="1" width="278" height="62" rx="14" fill="url(#b)" stroke="#234363" stroke-width="1.5"/>
+<g transform="translate(13 17)" stroke="#4EA3F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 8h18l5 7-5 7H5L1 15z M10 11l-4 4 4 4 M19 11l4 4-4 4"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="53" y="27" font-size="18" font-weight="700" fill="#EAF4FF">GitHub</text>
+<text x="53" y="47" font-size="13" fill="#7899B9">@Mandyalmanish87</text></g>
+<path d="M252 23h12v12 M264 23l-14 14" fill="none" stroke="#4EA3F5" stroke-width="1.8" stroke-linecap="round"/>
 </svg>

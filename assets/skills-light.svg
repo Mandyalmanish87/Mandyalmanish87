@@ -1,34 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="186" viewBox="0 0 1000 186" role="img" aria-labelledby="title">
-<title id="title">Languages, foundations and areas of exploration</title>
-<rect width="1000" height="186" rx="14" fill="#F3F8FF" stroke="#C8DDF2"/>
-<g transform="translate(14 14)">
-  <rect width="310" height="158" rx="10" fill="#FFFFFF" stroke="#C8DDF2"/>
-  <g transform="translate(17 18)" fill="none" stroke="#185FA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M 8 8 L 1 16 L 8 24 M 23 8 L 30 16 L 23 24 M 19 3 L 12 29"/></g>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="60" y="40" fill="#102E50" font-size="21" font-weight="700">Languages</text>
-    <text x="18" y="79" fill="#466887" font-size="17">C++</text>
-    <text x="18" y="106" fill="#466887" font-size="17">Python</text>
-  </g>
-  <path d="M 18 132 H 292" stroke="#C8DDF2"/>
-</g>
-<g transform="translate(340 14)">
-  <rect width="310" height="158" rx="10" fill="#FFFFFF" stroke="#C8DDF2"/>
-  <g transform="translate(17 18)" fill="none" stroke="#185FA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M 4 6 H 26 V 14 H 4 Z M 4 19 H 26 V 27 H 4 Z M 9 10 H 11 M 9 23 H 11"/></g>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="60" y="40" fill="#102E50" font-size="21" font-weight="700">Foundations</text>
-    <text x="18" y="79" fill="#466887" font-size="17">Data structures &amp; algorithms</text>
-    <text x="18" y="106" fill="#466887" font-size="17">Software engineering</text>
-  </g>
-  <path d="M 18 132 H 292" stroke="#C8DDF2"/>
-</g>
-<g transform="translate(666 14)">
-  <rect width="310" height="158" rx="10" fill="#FFFFFF" stroke="#C8DDF2"/>
-  <g transform="translate(17 18)" fill="none" stroke="#185FA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="5"/><path d="M 15 1 V 8 M 15 22 V 29 M 1 15 H 8 M 22 15 H 29 M 5 5 L 10 10 M 20 20 L 25 25 M 25 5 L 20 10 M 10 20 L 5 25"/></g>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="60" y="40" fill="#102E50" font-size="21" font-weight="700">Exploring</text>
-    <text x="18" y="79" fill="#466887" font-size="17">AI / ML &amp; LLM apps</text>
-    <text x="18" y="106" fill="#466887" font-size="17">Full-stack development</text>
-  </g>
-  <path d="M 18 132 H 292" stroke="#C8DDF2"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+<title id="title">Learning toolkit by category</title>
+
+<defs>
+  <linearGradient id="kbg" x2="100%" y2="100%"><stop offset="0" stop-color="#EAF3FE"/><stop offset=".6" stop-color="#F5F9FF"/><stop offset="1" stop-color="#DCEBFA"/></linearGradient>
+  <pattern id="kgrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#BBD3EC" stroke-width="1"/></pattern>
+  <radialGradient id="kglow"><stop offset="0" stop-color="#4798E5" stop-opacity=".32"/><stop offset="1" stop-color="#4798E5" stop-opacity="0"/></radialGradient>
+  <clipPath id="kclip"><rect width="1200" height="360" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#kclip)">
+<rect width="1200" height="360" fill="url(#kbg)"/>
+<rect width="1200" height="360" fill="url(#kgrid)" opacity=".55"/>
+
+<ellipse cx="1150" cy="160" rx="230" ry="260" fill="url(#kglow)" opacity=".5"/>
+<path d="M220 25V335" stroke="#B9D4EE" stroke-width="1.5"/>
+<text x="28" y="51" font-family="Consolas,monospace" font-size="15" letter-spacing="1.1" fill="#476C91">LANGUAGES</text><g transform="translate(244 24)">
+<rect width="81" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">C++</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">C++</text>
+</g><g transform="translate(335 24)">
+<rect width="108" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">Py</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">Python</text>
+</g><path d="M28 76H1170" stroke="#B9D4EE" stroke-dasharray="2 5" opacity=".6"/><text x="28" y="115" font-family="Consolas,monospace" font-size="15" letter-spacing="1.1" fill="#476C91">AI / ML</text><g transform="translate(244 88)">
+<rect width="117" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">AI</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">AI / ML</text>
+</g><g transform="translate(371 88)">
+<rect width="198" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">LL</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">LLM applications</text>
+</g><path d="M28 140H1170" stroke="#B9D4EE" stroke-dasharray="2 5" opacity=".6"/><text x="28" y="179" font-family="Consolas,monospace" font-size="15" letter-spacing="1.1" fill="#476C91">DEVELOPMENT</text><g transform="translate(244 152)">
+<rect width="144" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">FS</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">Full-stack</text>
+</g><path d="M28 204H1170" stroke="#B9D4EE" stroke-dasharray="2 5" opacity=".6"/><text x="28" y="243" font-family="Consolas,monospace" font-size="15" letter-spacing="1.1" fill="#476C91">FOUNDATIONS</text><g transform="translate(244 216)">
+<rect width="306" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">DS</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">Data structures &amp; algorithms</text>
+</g><g transform="translate(560 216)">
+<rect width="234" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">SE</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">Software engineering</text>
+</g><path d="M28 268H1170" stroke="#B9D4EE" stroke-dasharray="2 5" opacity=".6"/><text x="28" y="307" font-family="Consolas,monospace" font-size="15" letter-spacing="1.1" fill="#476C91">COMMUNITY</text><g transform="translate(244 280)">
+<rect width="153" height="42" rx="12" fill="#FFFFFF" stroke="#B9D4EE"/>
+<rect x="7" y="7" width="30" height="28" rx="7" fill="#287AC5" fill-opacity=".17"/>
+<text x="22" y="25" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#287AC5">OS</text>
+<text x="44" y="26" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#0B2A4A">Open source</text>
+</g></g><rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#B9D4EE" stroke-width="2"/>
 </svg>
