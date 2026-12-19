@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="title">
-<title id="title">03 ACTIVITY</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="64" viewBox="0 0 280 64" role="img" aria-labelledby="title">
+<title id="title">Connect via Email</title>
 <style>
 @keyframes drift { to { transform: rotate(360deg) } }
 @keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
@@ -37,13 +37,14 @@
 .run { animation:run 5s ease-in-out infinite }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important } }
 </style>
-<defs><linearGradient id="line" gradientUnits="userSpaceOnUse" x1="310" y1="37" x2="1190" y2="37"><stop offset="0" stop-color="#4EA3F5"/><stop offset="1" stop-color="#4EA3F5" stop-opacity=".08"/></linearGradient></defs>
-<g class="rise" font-family="Segoe UI,Arial,sans-serif">
- <text x="16" y="57" font-size="43" font-weight="800" fill="none" stroke="#4EA3F5" stroke-width="1.5">03</text>
- <circle cx="122" cy="42" r="4" fill="#4EA3F5"/>
- <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#EAF4FF">ACTIVITY</text>
-</g>
-<text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#7899B9">GitHub contributions and statistics</text>
-<rect class="grow" x="310" y="36" width="880" height="2" fill="#4EA3F5" opacity=".65"/>
-<circle class="run" cx="312" cy="37" r="3.5" fill="#4EA3F5"/>
+<defs><linearGradient id="b"><stop offset="0" stop-color="#08170D"/><stop offset="1" stop-color="#091A0E"/></linearGradient>
+<linearGradient id="bs"><stop offset="0" stop-color="#C3FACD" stop-opacity="0"/><stop offset=".5" stop-color="#C3FACD" stop-opacity=".3"/><stop offset="1" stop-color="#C3FACD" stop-opacity="0"/></linearGradient>
+<clipPath id="bc"><rect x="1" y="1" width="278" height="62" rx="14"/></clipPath></defs>
+<rect x="1" y="1" width="278" height="62" rx="14" fill="url(#b)" stroke="#102E1A" stroke-width="1.5"/>
+<g clip-path="url(#bc)"><rect class="button-sweep" x="0" y="0" width="80" height="64" fill="url(#bs)"/></g>
+<rect class="border-draw" x="1" y="1" width="278" height="62" rx="14" fill="none" stroke="#C3FACD" stroke-width="1.3"/>
+<g transform="translate(13 17)" stroke="#C3FACD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="5" width="26" height="20" rx="4"/><path d="M3 7l12 10L27 7"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="53" y="27" font-size="18" font-weight="700" fill="#E5FFEB">Email</text>
+<text x="53" y="47" font-size="13" fill="#3EB062">Send a message</text></g>
+<path class="pulse" d="M252 23h12v12 M264 23l-14 14" fill="none" stroke="#C3FACD" stroke-width="1.8" stroke-linecap="round"/>
 </svg>

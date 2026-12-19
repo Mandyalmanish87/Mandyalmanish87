@@ -37,13 +37,13 @@
 .run { animation:run 5s ease-in-out infinite }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important } }
 </style>
-<defs><linearGradient id="line" gradientUnits="userSpaceOnUse" x1="310" y1="37" x2="1190" y2="37"><stop offset="0" stop-color="#4EA3F5"/><stop offset="1" stop-color="#4EA3F5" stop-opacity=".08"/></linearGradient></defs>
+<defs><linearGradient id="line" gradientUnits="userSpaceOnUse" x1="310" y1="37" x2="1190" y2="37"><stop offset="0" stop-color="#74BE85"/><stop offset="1" stop-color="#74BE85" stop-opacity=".08"/></linearGradient></defs>
 <g class="rise" font-family="Segoe UI,Arial,sans-serif">
- <text x="16" y="57" font-size="43" font-weight="800" fill="none" stroke="#4EA3F5" stroke-width="1.5">04</text>
- <circle cx="122" cy="42" r="4" fill="#4EA3F5"/>
- <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#EAF4FF">CONNECT</text>
+ <text x="16" y="57" font-size="43" font-weight="800" fill="none" stroke="#74BE85" stroke-width="1.5">04</text>
+ <circle cx="122" cy="42" r="4" fill="#74BE85"/>
+ <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#164D26">CONNECT</text>
 </g>
-<text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#7899B9">where to find me</text>
-<rect class="grow" x="310" y="36" width="880" height="2" fill="#4EA3F5" opacity=".65"/>
-<circle class="run" cx="312" cy="37" r="3.5" fill="#4EA3F5"/>
+<text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#348448">where to find me</text>
+<rect class="grow" x="310" y="36" width="880" height="2" fill="#74BE85" opacity=".65"/>
+<circle class="run" cx="312" cy="37" r="3.5" fill="#74BE85"/>
 </svg>
