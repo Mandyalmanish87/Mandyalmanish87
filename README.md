@@ -35,11 +35,9 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v4-dark.svg" />
-  <img src="./assets/skills-v4-light.svg" alt="Languages: Python, C++, JavaScript, HTML, CSS, TypeScript — exposure; AI &amp; Agents: Ollama, Qwen 2.5, Gemini API, NVIDIA API, Cloudflare API; Frontend: React, Next.js, Tailwind CSS; Backend: Node.js, FastAPI; Databases: SQLite, Supabase, Firebase — explored; Cloud &amp; Hosting: Vercel — project exposure; DevOps &amp; OS: Git, GitHub, Docker, Linux, Ubuntu (WSL); Tools: VS Code, Antigravity, GitHub, Codex, Cursor" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v5-dark.svg" />
+  <img src="./assets/skills-v5-light.svg" alt="Languages: C, C#, TypeScript, Python; AI &amp; Agents: OpenAI, Ollama, Hugging Face, Qwen 2.5, NVIDIA API, Cursor, Cloudflare API, Google Gemini, OpenRouter, Anthropic Claude; Frontend: Tailwind CSS, React, Vite, HTML5, CSS3, Next.js; Backend: FastAPI, Node.js; Databases: MySQL, MongoDB, PostgreSQL, Firebase, Supabase, Redis, SQLite; Cloud &amp; Hosting: Cloudflare, Vercel, Netlify, AWS; DevOps &amp; OS: Linux, GitHub Actions, Ubuntu, Git, Docker; Tools: Cursor, GitHub, Android Studio, Codex, Visual Studio Code, Postman" width="100%" />
 </picture>
-
-<sub>Blue dots mark TypeScript — exposure, Firebase — explored, and Vercel — project exposure.</sub>
 
 </div>
 
