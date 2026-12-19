@@ -17,8 +17,8 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-01-dark.svg" />
-  <img src="./assets/section-01-light.svg" alt="01 About" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-01-dark.svg" />
+  <img src="./assets/heading-01-light.svg" alt="01 About" width="100%" />
 </picture>
 
 I'm **Manish**, a first-year B.Tech Chemical Engineering student at **NIT Hamirpur**. I'm interested in AI/ML and LLM applications, full-stack development, open source and software engineering.
@@ -28,8 +28,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-02-dark.svg" />
-  <img src="./assets/section-02-light.svg" alt="02 Toolkit" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-02-dark.svg" />
+  <img src="./assets/heading-02-light.svg" alt="02 Toolkit" width="100%" />
 </picture>
 
 <div align="center">
@@ -44,8 +44,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-dark.svg" />
-  <img src="./assets/section-03-light.svg" alt="03 Activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-03-dark.svg" />
+  <img src="./assets/heading-03-light.svg" alt="03 Activity" width="100%" />
 </picture>
 
 <div align="center">
@@ -84,8 +84,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-dark.svg" />
-  <img src="./assets/section-04-light.svg" alt="04 Connect" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-04-dark.svg" />
+  <img src="./assets/heading-04-light.svg" alt="04 Connect" width="100%" />
 </picture>
 
 <div align="center">

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="title">
-<title id="title">04 CONNECT</title>
+<title id="title">01 ABOUT</title>
 <style>
 @keyframes drift { to { transform: rotate(360deg) } }
 @keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
@@ -11,11 +11,11 @@
 </style>
 <defs><linearGradient id="line" gradientUnits="userSpaceOnUse" x1="310" y1="37" x2="1190" y2="37"><stop offset="0" stop-color="#287AC5"/><stop offset="1" stop-color="#287AC5" stop-opacity=".08"/></linearGradient></defs>
 <g font-family="Segoe UI,Arial,sans-serif">
- <text x="16" y="57" font-size="43" font-weight="800" fill="none" stroke="#287AC5" stroke-width="1.5">04</text>
+ <text x="16" y="57" font-size="43" font-weight="800" fill="none" stroke="#287AC5" stroke-width="1.5">01</text>
  <circle cx="122" cy="42" r="4" fill="#287AC5"/>
- <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#0B2A4A">CONNECT</text>
+ <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#0B2A4A">ABOUT</text>
 </g>
-<text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#476C91">where to find me</text>
-<path d="M310 37H1190" stroke="#287AC5" stroke-opacity=".65" stroke-width="1.6"/>
+<text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#476C91">who I am and what I build</text>
+<rect x="310" y="36" width="880" height="2" fill="#287AC5" opacity=".65"/>
 <circle class="run" cx="312" cy="37" r="3.5" fill="#287AC5"/>
 </svg>
