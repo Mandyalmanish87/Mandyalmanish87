@@ -119,8 +119,10 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v10-dark.svg" />
-  <img src="./assets/footer-v10-light.svg" alt="Thanks for stopping by" width="100%" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/footer-v10-dark.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer-v10-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v22-dark.gif" />
+  <img src="./assets/footer-v22-light.gif" alt="Thanks for stopping by" width="100%" />
 </picture>
 
 </div>
