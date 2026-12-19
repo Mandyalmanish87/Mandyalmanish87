@@ -16,6 +16,6 @@
  <text x="150" y="44" font-size="26" font-weight="800" letter-spacing="3" fill="#EAF4FF">ABOUT</text>
 </g>
 <text x="151" y="68" font-family="Consolas,monospace" font-size="13" fill="#7899B9">who I am and what I build</text>
-<path d="M310 37H1190" stroke="url(#line)" stroke-width="1.6"/>
+<path d="M310 37H1190" stroke="#4EA3F5" stroke-opacity=".65" stroke-width="1.6"/>
 <circle class="run" cx="312" cy="37" r="3.5" fill="#4EA3F5"/>
 </svg>
