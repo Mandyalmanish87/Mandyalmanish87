@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v7-dark.svg" />
-  <img src="./assets/hero-v7-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v8-dark.svg" />
+  <img src="./assets/hero-v8-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
 </picture>
 
 <br />
@@ -45,6 +45,11 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 </picture>
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v8-dark.svg" />
+  <img src="./assets/learning-v8-light.svg" alt="Currently learning C++, Python, DSA, AI/ML and software engineering" width="100%" />
+</picture>
 
 <!-- Brand icons from Simple Icons (CC0) and Devicon (MIT). See assets/DEVICON-LICENSE.txt. -->
 
