@@ -42,8 +42,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v16-dark.gif" />
-  <img src="./assets/learning-v16-light.gif" alt="Currently learning C++, Python, DSA, AI/ML and software engineering, with an animated pixel portrait of Manish" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v17-dark.gif" />
+  <img src="./assets/learning-v17-light.gif" alt="Currently learning C++, Python, DSA, AI/ML and software engineering, with an animated pixel portrait of Manish" width="100%" />
 </picture>
 
 <!-- Brand icons from Simple Icons (CC0) and Devicon (MIT). See assets/DEVICON-LICENSE.txt. -->
@@ -70,14 +70,14 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <tr>
 <td width="50%" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-stats-v20-dark.gif" />
-  <img src="./assets/activity-stats-v20-light.gif" alt="GitHub statistics" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-stats-v21-dark.gif" />
+  <img src="./assets/activity-stats-v21-light.gif" alt="GitHub statistics" width="100%" />
 </picture>
 </td>
 <td width="50%" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-langs-v20-dark.gif" />
-  <img src="./assets/activity-langs-v20-light.gif" alt="Top languages in public repositories" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-langs-v21-dark.gif" />
+  <img src="./assets/activity-langs-v21-light.gif" alt="Top languages in public repositories" width="100%" />
 </picture>
 </td>
 </tr>

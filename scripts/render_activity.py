@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageColor
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 NS = "{http://www.w3.org/2000/svg}"
-N = 24
+N = 60
 
 
 def font(size, bold=False):
@@ -98,9 +98,6 @@ def stats(root, theme, frame):
         d.text((55,y+5),label,font=F[17],fill=ink)
         value=values.get(key,"—")
         d.text((371,y+4),value,font=B[18],fill=mix(ink,hot,strength),anchor="ra")
-        if strength > .08:
-            width = round(340*strength)
-            d.line((24,y+29,24+width,y+29),fill=mix(line,accent,strength),width=2)
     cx,cy,r = 490,137,48
     d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=line,width=7)
     rank = values.get("level-rank-icon","—")
@@ -111,16 +108,9 @@ def stats(root, theme, frame):
     if fraction:
         d.arc((cx-r,cy-r,cx+r,cy+r),-90,-90+360*fraction*reveal,fill=accent,width=7)
     for j in range(12):
-        a = t + j*2*math.pi/12
-        c = hot if j < 2 else line
-        d.line((cx+57*math.cos(a),cy+57*math.sin(a),cx+61*math.cos(a),cy+61*math.sin(a)),fill=c,width=2)
-    for j in range(5):
-        a=t-j*.045
-        rr=53
-        x,y=cx+rr*math.cos(a),cy+rr*math.sin(a)
-        radius=max(1,3-j//6)
-        d.ellipse((x-radius,y-radius,x+radius,y+radius),
-                  fill=mix(line,hot,1-j/6))
+        a = j*2*math.pi/12
+        d.line((cx+57*math.cos(a),cy+57*math.sin(a),cx+61*math.cos(a),cy+61*math.sin(a)),
+               fill=line,width=2)
     d.text((cx,cy),rank,font=B[34],fill=ink,anchor="mm")
     d.text((cx,214),"Rank",font=F[16],fill=muted,anchor="mm")
     return im
@@ -158,15 +148,11 @@ def langs(root, theme, frame):
         distance = abs(((frame*6/40-i+3)%6)-3)
         pulse = (1+math.cos(math.pi*min(1,distance))) / 2
         c = bars[i] if i < len(bars) else accent
-        if pulse > .15:
-            d.rounded_rectangle((x-11,y-15,x+260,y+16),6,
-                                fill=mix(bg,accent,.12*pulse))
-        r = 5+round(pulse*2)
+        d.rounded_rectangle((x-11,y-15,x+260,y+16),6,
+                            fill=mix(bg,accent,.12*pulse))
+        r = 5
         d.ellipse((x-r,y-r,x+r,y+r),fill=c)
         d.text((x+16,y-11),f"{name}  {pct:g}%",font=F[17],fill=ink)
-        if pulse > .08:
-            d.line((x+16,y+12,x+16+int(65*pulse),y+12),
-                   fill=mix(line,accent,pulse),width=2)
     return im
 
 
@@ -210,12 +196,12 @@ for theme in ("dark","light"):
             continue
         frames=[render(root,theme,i*40/N) for i in range(N)]
         sample=Image.new("RGB",(frames[0].width,frames[0].height*4))
-        for j,i in enumerate((0,5,12,18)):
+        for j,i in enumerate((0,15,30,45)):
             sample.paste(frames[i],(0,j*frames[i].height))
-        palette=sample.quantize(colors=192,method=Image.Quantize.MEDIANCUT)
+        palette=sample.quantize(colors=256,method=Image.Quantize.MEDIANCUT)
         indexed=[f.quantize(palette=palette,dither=Image.Dither.NONE) for f in frames]
-        out=ASSETS/f"activity-{kind}-v20-{theme}.gif"
-        indexed[0].save(out,save_all=True,append_images=indexed[1:],duration=160,
+        out=ASSETS/f"activity-{kind}-v21-{theme}.gif"
+        indexed[0].save(out,save_all=True,append_images=indexed[1:],duration=50,
                         loop=0,optimize=True,disposal=1)
         with Image.open(out) as check:
             if check.n_frames < 12:
