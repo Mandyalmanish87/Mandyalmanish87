@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title">
+<title id="title">Current projects: Trakify, Teachify and PET.exe</title>
+<style>@keyframes pulse { 50% { opacity:.4 } } @keyframes trace { to { transform:translateX(280px) } }
+.pulse { animation:pulse 2.8s ease-in-out infinite } .trace { animation:trace 3.5s ease-in-out infinite alternate }
+@media (prefers-reduced-motion:reduce) { .pulse,.trace { animation:none } }</style>
+<g font-family="Consolas,monospace" fill="#278443"><text x="24" y="38" font-size="15" letter-spacing="2">&gt; CURRENT PROJECTS</text>
+<path d="M230 33H1176" stroke="#B9E3C2"/><g transform="translate(24 70)">
+<rect width="370" height="124" rx="12" fill="#F5FFF5" stroke="#B9E3C2" stroke-width="2"/>
+<circle class="pulse" cx="22" cy="25" r="4" fill="#278443" style="animation-delay:0.0s"/>
+<text x="36" y="31" font-size="19" font-weight="700" fill="#164D26">Trakify</text>
+<text x="20" y="65" font-size="14" fill="#278443">Academic attendance and timetables</text>
+<path d="M20 93H348" stroke="#B9E3C2"/><path class="trace" d="M20 93h40" stroke="#278443" stroke-width="2" style="animation-delay:0.0s"/>
+</g><g transform="translate(412 70)">
+<rect width="370" height="124" rx="12" fill="#F5FFF5" stroke="#B9E3C2" stroke-width="2"/>
+<circle class="pulse" cx="22" cy="25" r="4" fill="#278443" style="animation-delay:0.6s"/>
+<text x="36" y="31" font-size="19" font-weight="700" fill="#164D26">Teachify</text>
+<text x="20" y="65" font-size="14" fill="#278443">AI Learning Studio</text>
+<path d="M20 93H348" stroke="#B9E3C2"/><path class="trace" d="M20 93h40" stroke="#278443" stroke-width="2" style="animation-delay:0.6s"/>
+</g><g transform="translate(800 70)">
+<rect width="370" height="124" rx="12" fill="#F5FFF5" stroke="#B9E3C2" stroke-width="2"/>
+<circle class="pulse" cx="22" cy="25" r="4" fill="#278443" style="animation-delay:1.2s"/>
+<text x="36" y="31" font-size="19" font-weight="700" fill="#164D26">PET.exe</text>
+<text x="20" y="65" font-size="14" fill="#278443">Desktop AI companion</text>
+<path d="M20 93H348" stroke="#B9E3C2"/><path class="trace" d="M20 93h40" stroke="#278443" stroke-width="2" style="animation-delay:1.2s"/>
+</g></g></svg>

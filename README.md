@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v8-dark.svg" />
-  <img src="./assets/hero-v8-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v9-dark.svg" />
+  <img src="./assets/hero-v9-light.svg" alt="Manish — engineering student at NIT Hamirpur" width="100%" />
 </picture>
 
 <br />
@@ -26,8 +26,8 @@ I'm **Manish**, a first-year B.Tech Chemical Engineering student at **NIT Hamirp
 I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and software engineering. My current projects are **Trakify** for academic attendance and timetables, **Teachify** as an AI Learning Studio, and **PET.exe**, a desktop AI companion.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-v7-dark.svg" />
-  <img src="./assets/projects-v7-light.svg" alt="Current projects: Trakify, Teachify and PET.exe" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-v9-dark.svg" />
+  <img src="./assets/projects-v9-light.svg" alt="Current projects: Trakify, Teachify and PET.exe" width="100%" />
 </picture>
 
 <br />
@@ -40,8 +40,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v6-dark.svg" />
-  <img src="./assets/skills-v6-light.svg" alt="Languages: C, C#, TypeScript, Python; AI &amp; Agents: OpenAI, Ollama, Hugging Face, Qwen 2.5, NVIDIA API, Cursor, Cloudflare API, Google Gemini, OpenRouter, Anthropic Claude; Frontend: Tailwind CSS, React, Vite, HTML5, CSS3, Next.js; Backend: FastAPI, Node.js; Databases: MySQL, MongoDB, PostgreSQL, Firebase, Supabase, Redis, SQLite; Cloud &amp; Hosting: Cloudflare, Vercel, Netlify, AWS; DevOps &amp; OS: Linux, GitHub Actions, Ubuntu, Git, Docker; Tools: Cursor, GitHub, Android Studio, Codex, Visual Studio Code, Postman" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v9-dark.svg" />
+  <img src="./assets/skills-v9-light.svg" alt="Languages: C, C#, TypeScript, Python; AI &amp; Agents: OpenAI, Ollama, Hugging Face, Qwen 2.5, NVIDIA API, Cursor, Cloudflare API, Google Gemini, OpenRouter, Anthropic Claude; Frontend: Tailwind CSS, React, Vite, HTML5, CSS3, Next.js; Backend: FastAPI, Node.js; Databases: MySQL, MongoDB, PostgreSQL, Firebase, Supabase, Redis, SQLite; Cloud &amp; Hosting: Cloudflare, Vercel, Netlify, AWS; DevOps &amp; OS: Linux, GitHub Actions, Ubuntu, Git, Docker; Tools: Cursor, GitHub, Android Studio, Codex, Visual Studio Code, Postman" width="100%" />
 </picture>
 
 </div>
@@ -61,6 +61,11 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 </picture>
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/monitor-v9-dark.svg" />
+  <img src="./assets/monitor-v9-light.svg" alt="Decorative activity waveform" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;custom_title=Manish%27s%20Contribution%20Graph&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=06120A&amp;color=D4FCDC&amp;title_color=E5FFEB&amp;line=C3FACD&amp;point=E5FFEB&amp;area_color=49985A" />
@@ -122,8 +127,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v6-dark.svg" />
-  <img src="./assets/footer-v6-light.svg" alt="Thanks for stopping by" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v9-dark.svg" />
+  <img src="./assets/footer-v9-light.svg" alt="Thanks for stopping by" width="100%" />
 </picture>
 
 </div>

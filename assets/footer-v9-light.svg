@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-labelledby="title">
+<title id="title">Thanks for stopping by</title><style>
+@keyframes message { 0%,25% { opacity:1 } 30%,100% { opacity:0 } }
+@keyframes cursor { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+.message { animation:message 12s linear infinite; opacity:0 } .cursor { animation:cursor 1s step-end infinite }
+@media (prefers-reduced-motion:reduce) { .message,.cursor { animation:none } .message { opacity:0 } .first { opacity:1 } }</style>
+<rect x="1" y="1" width="1198" height="158" rx="18" fill="#F5FFF5" stroke="#B9E3C2" stroke-width="2"/>
+<g font-family="Consolas,monospace" text-anchor="middle"><text x="600" y="49" font-size="24" font-weight="700" fill="#164D26">Thanks for stopping by</text>
+<text x="600" y="82" font-size="14" fill="#278443">PROFILE SESSION</text>
+<g font-size="16" fill="#164D26"><text class="message first" x="600" y="118">&gt; Learning every day</text><text class="message" style="animation-delay:3s" x="600" y="118">&gt; Building projects</text><text class="message" style="animation-delay:6s" x="600" y="118">&gt; See you around</text><text class="message" style="animation-delay:9s" x="600" y="118">&gt; Session complete</text></g>
+<rect class="cursor" x="746" y="105" width="8" height="16" fill="#278443"/></g></svg>
