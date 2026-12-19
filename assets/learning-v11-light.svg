@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title">
+  <title id="title">Learning dashboard: C++, Python, DSA, AI/ML and software engineering</title>
+  <style>@media (prefers-reduced-motion:reduce) { .motion { display:none } }</style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#B9E3C2" stroke-width="1" />
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#278443" stop-opacity=".35" />
+      <stop offset="1" stop-color="#278443" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="368" rx="18" fill="#F5FFF5" stroke="#B9E3C2" stroke-width="2" />
+  <g font-family="Consolas,monospace">
+    <text x="28" y="37" font-size="17" fill="#164D26" font-weight="700" letter-spacing="2">&gt; LEARNING DASHBOARD</text>
+    <circle cx="1000" cy="31" r="4" fill="#278443" />
+    <text x="1013" y="36" font-size="12" fill="#278443" letter-spacing="1">STUDY TRACKS</text>
+    <path d="M28 51H1172" stroke="#B9E3C2" />
+    <g transform="translate(28 68)">
+      <rect width="610" height="48" rx="9" fill="#E6F8E8" stroke="#B9E3C2" />
+      <rect x="9" y="8" width="40" height="32" rx="7" fill="#F5FFF5" stroke="#B9E3C2" />
+      <text x="29" y="29" font-size="14" fill="#278443" text-anchor="middle" font-weight="700">&lt;&gt;</text>
+      <text x="62" y="21" font-size="16" fill="#164D26" font-weight="700">C++</text>
+      <text x="62" y="38" font-size="12" fill="#387647">Language fundamentals</text>
+      <rect x="550" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="560" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="570" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="580" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="590" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="550" y="16" width="5" height="16" rx="2" fill="#469556" class="motion">
+        <animate attributeName="x" values="550;590;550" dur="3.5s" repeatCount="indefinite" begin="0.0s" />
+      </rect>
+    </g>
+    <g transform="translate(28 125)">
+      <rect width="610" height="48" rx="9" fill="#E6F8E8" stroke="#B9E3C2" />
+      <rect x="9" y="8" width="40" height="32" rx="7" fill="#F5FFF5" stroke="#B9E3C2" />
+      <text x="29" y="29" font-size="14" fill="#278443" text-anchor="middle" font-weight="700">Py</text>
+      <text x="62" y="21" font-size="16" fill="#164D26" font-weight="700">Python</text>
+      <text x="62" y="38" font-size="12" fill="#387647">Programming practice</text>
+      <rect x="550" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="560" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="570" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="580" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="590" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="550" y="16" width="5" height="16" rx="2" fill="#469556" class="motion">
+        <animate attributeName="x" values="550;590;550" dur="3.5s" repeatCount="indefinite" begin="0.35s" />
+      </rect>
+    </g>
+    <g transform="translate(28 182)">
+      <rect width="610" height="48" rx="9" fill="#E6F8E8" stroke="#B9E3C2" />
+      <rect x="9" y="8" width="40" height="32" rx="7" fill="#F5FFF5" stroke="#B9E3C2" />
+      <text x="29" y="29" font-size="14" fill="#278443" text-anchor="middle" font-weight="700">[]</text>
+      <text x="62" y="21" font-size="16" fill="#164D26" font-weight="700">DSA</text>
+      <text x="62" y="38" font-size="12" fill="#387647">Data structures &amp; algorithms</text>
+      <rect x="550" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="560" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="570" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="580" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="590" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="550" y="16" width="5" height="16" rx="2" fill="#469556" class="motion">
+        <animate attributeName="x" values="550;590;550" dur="3.5s" repeatCount="indefinite" begin="0.7s" />
+      </rect>
+    </g>
+    <g transform="translate(28 239)">
+      <rect width="610" height="48" rx="9" fill="#E6F8E8" stroke="#B9E3C2" />
+      <rect x="9" y="8" width="40" height="32" rx="7" fill="#F5FFF5" stroke="#B9E3C2" />
+      <text x="29" y="29" font-size="14" fill="#278443" text-anchor="middle" font-weight="700">AI</text>
+      <text x="62" y="21" font-size="16" fill="#164D26" font-weight="700">AI / ML</text>
+      <text x="62" y="38" font-size="12" fill="#387647">Models &amp; applications</text>
+      <rect x="550" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="560" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="570" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="580" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="590" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="550" y="16" width="5" height="16" rx="2" fill="#469556" class="motion">
+        <animate attributeName="x" values="550;590;550" dur="3.5s" repeatCount="indefinite" begin="1.0499999999999998s" />
+      </rect>
+    </g>
+    <g transform="translate(28 296)">
+      <rect width="610" height="48" rx="9" fill="#E6F8E8" stroke="#B9E3C2" />
+      <rect x="9" y="8" width="40" height="32" rx="7" fill="#F5FFF5" stroke="#B9E3C2" />
+      <text x="29" y="29" font-size="14" fill="#278443" text-anchor="middle" font-weight="700">{}</text>
+      <text x="62" y="21" font-size="16" fill="#164D26" font-weight="700">Software engineering</text>
+      <text x="62" y="38" font-size="12" fill="#387647">Development practices</text>
+      <rect x="550" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="560" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="570" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="580" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="590" y="18" width="5" height="12" rx="2" fill="#278443" opacity=".35" />
+      <rect x="550" y="16" width="5" height="16" rx="2" fill="#469556" class="motion">
+        <animate attributeName="x" values="550;590;550" dur="3.5s" repeatCount="indefinite" begin="1.4s" />
+      </rect>
+    </g>
+    <rect x="660" y="68" width="512" height="265" rx="13" fill="#E6F8E8" stroke="#B9E3C2" />
+    <rect x="661" y="69" width="510" height="263" rx="12" fill="url(#grid)" opacity=".7" />
+    <circle cx="916" cy="191" r="112" fill="url(#glow)" />
+    <circle cx="916" cy="191" r="98" fill="none" stroke="#278443" stroke-opacity=".55" stroke-dasharray="3 6" />
+    <circle cx="916" cy="191" r="77" fill="none" stroke="#278443" stroke-opacity=".55" stroke-dasharray="1 5" />
+    <circle cx="916" cy="191" r="53" fill="none" stroke="#278443" stroke-opacity=".55" />
+    <path d="M969.0 191.0L889.5 236.9" stroke="#278443" stroke-opacity=".6" />
+    <circle cx="969.0" cy="191.0" r="4" fill="#278443" />
+    <path d="M942.5 236.9L863.0 191.0" stroke="#278443" stroke-opacity=".6" />
+    <circle cx="942.5" cy="236.9" r="4" fill="#278443" />
+    <path d="M889.5 236.9L889.5 145.1" stroke="#278443" stroke-opacity=".6" />
+    <circle cx="889.5" cy="236.9" r="4" fill="#278443" />
+    <path d="M863.0 191.0L942.5 145.1" stroke="#278443" stroke-opacity=".6" />
+    <circle cx="863.0" cy="191.0" r="4" fill="#278443" />
+    <path d="M889.5 145.1L969.0 191.0" stroke="#278443" stroke-opacity=".6" />
+    <circle cx="889.5" cy="145.1" r="4" fill="#278443" />
+    <path d="M942.5 145.1L942.5 236.9" stroke="#278443" stroke-opacity=".6" />
+    <circle cx="942.5" cy="145.1" r="4" fill="#278443" />
+    <circle cx="916" cy="191" r="20" fill="#F5FFF5" stroke="#278443" stroke-width="2" />
+    <text x="916" y="197" font-size="15" fill="#164D26" text-anchor="middle" font-weight="700">AI</text>
+    <g class="motion">
+      <circle cx="1014" cy="191" r="5" fill="#469556" />
+      <animateTransform attributeName="transform" type="rotate" from="0 916 191" to="360 916 191" dur="12s" repeatCount="indefinite" />
+    </g>
+    <g class="motion">
+      <circle cx="993" cy="191" r="5" fill="#469556" />
+      <animateTransform attributeName="transform" type="rotate" from="130 916 191" to="490 916 191" dur="9s" repeatCount="indefinite" />
+    </g>
+    <text x="916" y="320" font-size="12" fill="#278443" text-anchor="middle" letter-spacing="2">NEURAL LEARNING ORBIT</text>
+  </g>
+</svg>

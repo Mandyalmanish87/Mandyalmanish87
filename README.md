@@ -42,8 +42,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v10-dark.svg" />
-  <img src="./assets/learning-v10-light.svg" alt="Currently learning C++, Python, DSA, AI/ML and software engineering" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v11-dark.svg" />
+  <img src="./assets/learning-v11-light.svg" alt="Currently learning C++, Python, DSA, AI/ML and software engineering" width="100%" />
 </picture>
 
 <!-- Brand icons from Simple Icons (CC0) and Devicon (MIT). See assets/DEVICON-LICENSE.txt. -->
