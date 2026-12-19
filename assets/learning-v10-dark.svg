@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+  <title id="title">Learning dashboard: C++, Python, DSA, AI/ML and software engineering</title>
+  <style>@media (prefers-reduced-motion:reduce) { .motion { display:none } }</style>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="#06120A" stroke="#164329" stroke-width="2" />
+  <g font-family="Consolas,monospace">
+    <text x="28" y="35" font-size="15" letter-spacing="2" fill="#55D878">&gt; LEARNING DASHBOARD</text>
+    <g transform="translate(28 74)">
+      <circle cx="6" cy="0" r="4" fill="#55D878" />
+      <text x="22" y="5" font-size="16" font-weight="700" fill="#D4FCDC">C++</text>
+      <text x="245" y="5" font-size="14" fill="#55D878">Language fundamentals</text>
+      <path d="M0 19H595" stroke="#164329" stroke-dasharray="3 5" />
+    </g>
+    <g transform="translate(28 117)">
+      <circle cx="6" cy="0" r="4" fill="#55D878" />
+      <text x="22" y="5" font-size="16" font-weight="700" fill="#D4FCDC">Python</text>
+      <text x="245" y="5" font-size="14" fill="#55D878">Programming practice</text>
+      <path d="M0 19H595" stroke="#164329" stroke-dasharray="3 5" />
+    </g>
+    <g transform="translate(28 160)">
+      <circle cx="6" cy="0" r="4" fill="#55D878" />
+      <text x="22" y="5" font-size="16" font-weight="700" fill="#D4FCDC">DSA</text>
+      <text x="245" y="5" font-size="14" fill="#55D878">Data structures and algorithms</text>
+      <path d="M0 19H595" stroke="#164329" stroke-dasharray="3 5" />
+    </g>
+    <g transform="translate(28 203)">
+      <circle cx="6" cy="0" r="4" fill="#55D878" />
+      <text x="22" y="5" font-size="16" font-weight="700" fill="#D4FCDC">AI / ML</text>
+      <text x="245" y="5" font-size="14" fill="#55D878">Models and applications</text>
+      <path d="M0 19H595" stroke="#164329" stroke-dasharray="3 5" />
+    </g>
+    <g transform="translate(28 246)">
+      <circle cx="6" cy="0" r="4" fill="#55D878" />
+      <text x="22" y="5" font-size="16" font-weight="700" fill="#D4FCDC">Software engineering</text>
+      <text x="245" y="5" font-size="14" fill="#55D878">Development practices</text>
+      <path d="M0 19H595" stroke="#164329" stroke-dasharray="3 5" />
+    </g>
+    <rect x="650" y="48" width="520" height="246" rx="12" fill="#0C2313" stroke="#164329" />
+    <path d="M700 105L825 80" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 105L825 140" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 105L825 200" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 105L825 260" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 160L825 80" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 160L825 140" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 160L825 200" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 160L825 260" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 215L825 80" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 215L825 140" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 215L825 200" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M700 215L825 260" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 80L950 100" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 80L950 170" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 80L950 240" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 140L950 100" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 140L950 170" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 140L950 240" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 200L950 100" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 200L950 170" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 200L950 240" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 260L950 100" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 260L950 170" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M825 260L950 240" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M950 100L1075 145" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M950 100L1075 200" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M950 170L1075 145" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M950 170L1075 200" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M950 240L1075 145" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <path d="M950 240L1075 200" stroke="#55D878" stroke-opacity=".45" fill="none" />
+    <circle cx="700" cy="105" r="6" fill="#55D878" />
+    <circle cx="700" cy="160" r="6" fill="#55D878" />
+    <circle cx="700" cy="215" r="6" fill="#55D878" />
+    <circle cx="825" cy="80" r="6" fill="#55D878" />
+    <circle cx="825" cy="140" r="6" fill="#55D878" />
+    <circle cx="825" cy="200" r="6" fill="#55D878" />
+    <circle cx="825" cy="260" r="6" fill="#55D878" />
+    <circle cx="950" cy="100" r="6" fill="#55D878" />
+    <circle cx="950" cy="170" r="6" fill="#55D878" />
+    <circle cx="950" cy="240" r="6" fill="#55D878" />
+    <circle cx="1075" cy="145" r="6" fill="#55D878" />
+    <circle cx="1075" cy="200" r="6" fill="#55D878" />
+    <text x="910" y="285" text-anchor="middle" font-size="12" letter-spacing="2" fill="#55D878">NEURAL NETWORK</text>
+  </g>
+  <g class="motion" fill="#55D878">
+    <circle cx="700" cy="105" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.00s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="700" cy="160" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.15s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="700" cy="215" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.30s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="825" cy="80" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.45s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="825" cy="140" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.60s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="825" cy="200" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.75s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="825" cy="260" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="0.90s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="950" cy="100" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="1.05s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="950" cy="170" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="1.20s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="950" cy="240" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="1.35s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1075" cy="145" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="1.50s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1075" cy="200" r="6">
+      <animate attributeName="r" values="6;9;6" dur="3s" begin="1.65s" repeatCount="indefinite" />
+    </circle>
+    <circle r="4" opacity=".9">
+      <animateMotion path="M700 105L825 140L950 170L1075 145" dur="4s" begin="0s" repeatCount="indefinite" />
+    </circle>
+    <circle r="4" opacity=".9">
+      <animateMotion path="M700 160L825 200L950 240L1075 200" dur="4s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+    <circle r="4" opacity=".9">
+      <animateMotion path="M700 215L825 80L950 100L1075 145" dur="4s" begin="2.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

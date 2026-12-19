@@ -23,12 +23,7 @@
 
 I'm **Manish**, a first-year B.Tech Chemical Engineering student at **NIT Hamirpur**. I'm interested in AI/ML and LLM applications, full-stack development, open source and software engineering.
 
-I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and software engineering. My current projects are **Trakify** for academic attendance and timetables, **Teachify** as an AI Learning Studio, and **PET.exe**, a desktop AI companion.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-v9-dark.svg" />
-  <img src="./assets/projects-v9-light.svg" alt="Current projects: Trakify, Teachify and PET.exe" width="100%" />
-</picture>
+I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and software engineering.
 
 <br />
 
@@ -47,8 +42,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v8-dark.svg" />
-  <img src="./assets/learning-v8-light.svg" alt="Currently learning C++, Python, DSA, AI/ML and software engineering" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-v10-dark.svg" />
+  <img src="./assets/learning-v10-light.svg" alt="Currently learning C++, Python, DSA, AI/ML and software engineering" width="100%" />
 </picture>
 
 <!-- Brand icons from Simple Icons (CC0) and Devicon (MIT). See assets/DEVICON-LICENSE.txt. -->
@@ -61,11 +56,6 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 </picture>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/monitor-v9-dark.svg" />
-  <img src="./assets/monitor-v9-light.svg" alt="Decorative activity waveform" width="100%" />
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;custom_title=Manish%27s%20Contribution%20Graph&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=06120A&amp;color=D4FCDC&amp;title_color=E5FFEB&amp;line=C3FACD&amp;point=E5FFEB&amp;area_color=49985A" />
@@ -127,8 +117,8 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v9-dark.svg" />
-  <img src="./assets/footer-v9-light.svg" alt="Thanks for stopping by" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v10-dark.svg" />
+  <img src="./assets/footer-v10-light.svg" alt="Thanks for stopping by" width="100%" />
 </picture>
 
 </div>
