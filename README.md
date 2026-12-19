@@ -51,31 +51,27 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=0A1729&amp;color=9CCBFA&amp;title_color=EAF4FF&amp;line=4EA3F5&amp;point=EAF4FF&amp;area_color=1D5FA8" />
-  <img src="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=FFFFFF&amp;color=1D5FA8&amp;title_color=0B2A4A&amp;line=3B8FE0&amp;point=0B2A4A&amp;area_color=BCD8F6" alt="GitHub contribution activity graph" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;custom_title=Manish%27s%20Contribution%20Graph&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=0A1729&amp;color=9CCBFA&amp;title_color=EAF4FF&amp;line=4EA3F5&amp;point=EAF4FF&amp;area_color=1D5FA8" />
+  <img src="https://readme-activity-graph.vercel.app/graph?username=Mandyalmanish87&amp;custom_title=Manish%27s%20Contribution%20Graph&amp;area=true&amp;hide_border=true&amp;radius=16&amp;bg_color=FFFFFF&amp;color=1D5FA8&amp;title_color=0B2A4A&amp;line=3B8FE0&amp;point=0B2A4A&amp;area_color=BCD8F6" alt="GitHub contribution activity graph" width="100%" />
 </picture>
 
 <br /><br />
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-
+<tr>
+<td width="50%" align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-zeta-sepia-19.vercel.app/api?username=Mandyalmanish87&amp;custom_title=GitHub%20activity&amp;show_icons=true&amp;bg_color=0A1729&amp;title_color=9CCBFA&amp;text_color=C9DDF2&amp;icon_color=4EA3F5&amp;border_color=1C3656&amp;border_radius=16" />
   <img src="https://github-readme-stats-zeta-sepia-19.vercel.app/api?username=Mandyalmanish87&amp;custom_title=GitHub%20activity&amp;show_icons=true&amp;bg_color=FFFFFF&amp;title_color=1D5FA8&amp;text_color=3A5F86&amp;icon_color=3B8FE0&amp;border_color=CFE2F8&amp;border_radius=16" alt="GitHub statistics" width="100%" />
 </picture>
-
-    </td>
-    <td width="50%" align="center">
-
+</td>
+<td width="50%" align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-zeta-sepia-19.vercel.app/api/top-langs/?username=Mandyalmanish87&amp;layout=compact&amp;bg_color=0A1729&amp;title_color=9CCBFA&amp;text_color=C9DDF2&amp;border_color=1C3656&amp;border_radius=16" />
   <img src="https://github-readme-stats-zeta-sepia-19.vercel.app/api/top-langs/?username=Mandyalmanish87&amp;layout=compact&amp;bg_color=FFFFFF&amp;title_color=1D5FA8&amp;text_color=3A5F86&amp;border_color=CFE2F8&amp;border_radius=16" alt="Top languages in public repositories" width="100%" />
 </picture>
-
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <picture>
