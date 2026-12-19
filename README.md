@@ -70,22 +70,22 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <tr>
 <td width="50%" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-stats-v19-dark.gif" />
-  <img src="./assets/activity-stats-v19-light.gif" alt="GitHub statistics" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-stats-v20-dark.gif" />
+  <img src="./assets/activity-stats-v20-light.gif" alt="GitHub statistics" width="100%" />
 </picture>
 </td>
 <td width="50%" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-langs-v19-dark.gif" />
-  <img src="./assets/activity-langs-v19-light.gif" alt="Top languages in public repositories" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-langs-v20-dark.gif" />
+  <img src="./assets/activity-langs-v20-light.gif" alt="Top languages in public repositories" width="100%" />
 </picture>
 </td>
 </tr>
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-streak-v19-dark.gif" />
-  <img src="./assets/activity-streak-v19-light.gif" alt="GitHub contribution streak" width="70%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-streak-v20-dark.png" />
+  <img src="./assets/activity-streak-v20-light.png" alt="GitHub contribution streak" width="70%" />
 </picture>
 
 </div>

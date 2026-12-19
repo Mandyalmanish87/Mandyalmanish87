@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageColor
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 NS = "{http://www.w3.org/2000/svg}"
-N = 40
+N = 24
 
 
 def font(size, bold=False):
@@ -47,16 +47,6 @@ def mix(a, b, t):
     return tuple(round(x + (y-x)*t) for x, y in zip(a, b))
 
 
-def count_up(value, frame, delay=0):
-    """Briefly count to the real value, then hold it for the rest of the loop."""
-    try:
-        number = int(value.replace(",", ""))
-    except ValueError:
-        return value
-    progress = max(0, min(1, (frame-delay)/9))
-    return f"{round(number * (1-(1-progress)**3)):,}"
-
-
 def base(size, theme, title):
     bg, panel, line, ink, muted, accent, hot = colors(theme)
     im = Image.new("RGB", size, bg)
@@ -69,7 +59,7 @@ def base(size, theme, title):
 
 def icon(d, kind, x, y, color, phase):
     # Small animated, recognizable symbols for each metric.
-    y += round(2 * math.sin(phase))
+    # Keep symbols steady while the row highlight moves.
     if kind == 0:
         pts = [(x+8+(8 if i%2 == 0 else 3.5)*math.sin(i*math.pi/5),
                 y+8-(8 if i%2 == 0 else 3.5)*math.cos(i*math.pi/5)) for i in range(10)]
@@ -97,40 +87,40 @@ def stats(root, theme, frame):
               ("Pull requests", "prs"), ("Issues", "issues"),
               ("Contributed · last year", "contribs")]
     t = frame/N * 2*math.pi
-    active = (frame//8) % 5
+    position = frame / 8
     for i,(label,key) in enumerate(labels):
         y = 64+i*36
-        strength = max(0, 1-abs(((frame/8-i+2.5)%5)-2.5)*1.8)
+        distance = abs(((position-i+2.5)%5)-2.5)
+        strength = (1+math.cos(math.pi*min(1,distance))) / 2
         d.rounded_rectangle((20,y,383,y+31), 7,
-                            fill=mix(bg,accent,.04+.22*strength))
-        icon(d,i,29,y+7,hot if i == active else accent,t*2+i)
+                            fill=mix(bg,accent,.04+.15*strength))
+        icon(d,i,29,y+7,mix(accent,hot,strength),t*2+i)
         d.text((55,y+5),label,font=F[17],fill=ink)
-        value=count_up(values.get(key,"—"),frame,i)
-        d.text((371,y+4),value,font=B[18],fill=hot if i == active else ink,anchor="ra")
-        if i == active:
-            x = 22 + int((frame%8)/7*358)
-            d.line((max(21,x-35),y+29,min(x+12,382),y+29),fill=accent,width=3)
-            d.ellipse((x-2,y+26,x+3,y+31),fill=hot)
+        value=values.get(key,"—")
+        d.text((371,y+4),value,font=B[18],fill=mix(ink,hot,strength),anchor="ra")
+        if strength > .08:
+            width = round(340*strength)
+            d.line((24,y+29,24+width,y+29),fill=mix(line,accent,strength),width=2)
     cx,cy,r = 490,137,48
     d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=line,width=7)
     rank = values.get("level-rank-icon","—")
     source = ET.tostring(root,encoding="unicode")
     match = re.search(r"stroke-dashoffset[:=]([\d.]+)", source)
     fraction = max(0,min(1,1-float(match.group(1))/251.327)) if match else 0
-    reveal = min(1,frame/8)
+    reveal = 1
     if fraction:
         d.arc((cx-r,cy-r,cx+r,cy+r),-90,-90+360*fraction*reveal,fill=accent,width=7)
     for j in range(12):
         a = t + j*2*math.pi/12
         c = hot if j < 2 else line
         d.line((cx+57*math.cos(a),cy+57*math.sin(a),cx+61*math.cos(a),cy+61*math.sin(a)),fill=c,width=2)
-    for j in range(16):
-        a=t*2-j*.035
+    for j in range(5):
+        a=t-j*.045
         rr=53
         x,y=cx+rr*math.cos(a),cy+rr*math.sin(a)
         radius=max(1,3-j//6)
         d.ellipse((x-radius,y-radius,x+radius,y+radius),
-                  fill=mix(line,hot,1-j/17))
+                  fill=mix(line,hot,1-j/6))
     d.text((cx,cy),rank,font=B[34],fill=ink,anchor="mm")
     d.text((cx,214),"Rank",font=F[16],fill=muted,anchor="mm")
     return im
@@ -147,7 +137,7 @@ def langs(root, theme, frame):
     bars = [e.get("fill",accent) for e in root.iter(NS+"rect")
             if e.get("data-testid") == "lang-progress"]
     d.rounded_rectangle((25,72,575,91),9,fill=line)
-    reveal = min(1,(frame+1)/9)
+    reveal = 1
     x = 25
     for i,(name,pct) in enumerate(names):
         end = x + 550*pct/100
@@ -156,7 +146,7 @@ def langs(root, theme, frame):
             d.rectangle((round(x),74,round(right),89),fill=bars[i] if i < len(bars) else accent)
         x = end
     # A broad moving reflection stays inside the proportional bar.
-    shine = 25 + int((frame%20)/19*550)
+    shine = 25 + int((1-math.cos(frame/40*2*math.pi))/2*550)
     if reveal == 1:
         for dx in range(-7,8):
             xx=shine+dx
@@ -165,16 +155,18 @@ def langs(root, theme, frame):
     for i,(name,pct) in enumerate(names[:6]):
         col,row = i//3,i%3
         x,y = 28+col*285,118+row*40
-        pulse = max(0,math.cos((frame/5-i)*math.pi/3))
+        distance = abs(((frame*6/40-i+3)%6)-3)
+        pulse = (1+math.cos(math.pi*min(1,distance))) / 2
         c = bars[i] if i < len(bars) else accent
         if pulse > .15:
             d.rounded_rectangle((x-11,y-15,x+260,y+16),6,
-                                fill=mix(bg,accent,.16*pulse))
+                                fill=mix(bg,accent,.12*pulse))
         r = 5+round(pulse*2)
         d.ellipse((x-r,y-r,x+r,y+r),fill=c)
         d.text((x+16,y-11),f"{name}  {pct:g}%",font=F[17],fill=ink)
-        if pulse > .65:
-            d.line((x+16,y+12,x+int(30+65*pulse),y+12),fill=accent,width=2)
+        if pulse > .08:
+            d.line((x+16,y+12,x+16+int(65*pulse),y+12),
+                   fill=mix(line,accent,pulse),width=2)
     return im
 
 
@@ -196,24 +188,10 @@ def streak(root, theme, frame):
         if i == 1:
             r=48; cy=99
             d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=line,width=6)
-            d.arc((cx-r,cy-r,cx+r,cy+r),-90,-90+360*min(1,(frame+1)/8),fill=accent,width=6)
-            for j in range(8):
-                a=t*2+j*math.pi/4
-                x,y=cx+56*math.cos(a),cy+56*math.sin(a)
-                d.ellipse((x-2,y-2,x+2,y+2),fill=hot if j == 0 else line)
-            # Flame silhouette changes every frame.
-            tip=22+round(5*math.sin(t*4))
-            sway=round(4*math.sin(t*3))
-            d.polygon([(cx+sway,tip),(cx+9,34),(cx+11,40),(cx+7,46),
-                       (cx,49),(cx-9,44),(cx-10,37),(cx-5,30)],fill=accent)
-            d.polygon([(cx+1,32),(cx+6,39),(cx+4,45),(cx,47),(cx-5,41)],fill=hot)
-            for j in range(8):
-                y=32-((frame*2+j*7)%19)
-                x=cx+round(8*math.sin(t*3+j*2))
-                d.ellipse((x-1,y-1,x+1,y+1),fill=hot)
-            d.text((cx,cy),count_up(value,frame,2),font=B[34],fill=ink,anchor="mm")
+            d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=accent,width=6)
+            d.text((cx,cy),value,font=B[34],fill=ink,anchor="mm")
         else:
-            d.text((cx,99),count_up(value,frame,i),font=B[42],fill=ink,anchor="mm")
+            d.text((cx,99),value,font=B[42],fill=ink,anchor="mm")
             for j in range(9):
                 x=cx-32+j*8
                 h=3+round(4*(1+math.sin(t*2+j*.65))/2)
@@ -227,16 +205,19 @@ def streak(root, theme, frame):
 for theme in ("dark","light"):
     for kind,render in (("stats",stats),("langs",langs),("streak",streak)):
         root=snapshot(kind,theme)
-        frames=[render(root,theme,i) for i in range(N)]
+        if kind == "streak":
+            render(root,theme,0).save(ASSETS/f"activity-streak-v20-{theme}.png",optimize=True)
+            continue
+        frames=[render(root,theme,i*40/N) for i in range(N)]
         sample=Image.new("RGB",(frames[0].width,frames[0].height*4))
-        for j,i in enumerate((0,9,20,30)):
+        for j,i in enumerate((0,5,12,18)):
             sample.paste(frames[i],(0,j*frames[i].height))
         palette=sample.quantize(colors=192,method=Image.Quantize.MEDIANCUT)
         indexed=[f.quantize(palette=palette,dither=Image.Dither.NONE) for f in frames]
-        out=ASSETS/f"activity-{kind}-v19-{theme}.gif"
-        indexed[0].save(out,save_all=True,append_images=indexed[1:],duration=100,
+        out=ASSETS/f"activity-{kind}-v20-{theme}.gif"
+        indexed[0].save(out,save_all=True,append_images=indexed[1:],duration=160,
                         loop=0,optimize=True,disposal=1)
         with Image.open(out) as check:
-            if check.n_frames < 20:
+            if check.n_frames < 12:
                 raise ValueError(f"Insufficient animation frames: {out}")
         print(out.name)
