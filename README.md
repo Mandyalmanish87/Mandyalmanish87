@@ -35,11 +35,15 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v3-dark.svg" />
-  <img src="./assets/skills-v3-light.svg" alt="Learning toolkit by category: C++, Python, AI/ML, LLM applications, full-stack development, data structures and algorithms, software engineering, open source" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-v4-dark.svg" />
+  <img src="./assets/skills-v4-light.svg" alt="Languages: Python, C++, JavaScript, HTML, CSS, TypeScript — exposure; AI &amp; Agents: Ollama, Qwen 2.5, Gemini API, NVIDIA API, Cloudflare API; Frontend: React, Next.js, Tailwind CSS; Backend: Node.js, FastAPI; Databases: SQLite, Supabase, Firebase — explored; Cloud &amp; Hosting: Vercel — project exposure; DevOps &amp; OS: Git, GitHub, Docker, Linux, Ubuntu (WSL); Tools: VS Code, Antigravity, GitHub, Codex, Cursor" width="100%" />
 </picture>
 
+<sub>Blue dots mark TypeScript — exposure, Firebase — explored, and Vercel — project exposure.</sub>
+
 </div>
+
+<!-- Brand icons from Simple Icons (CC0) and Devicon (MIT). See assets/DEVICON-LICENSE.txt. -->
 
 <br />
 
