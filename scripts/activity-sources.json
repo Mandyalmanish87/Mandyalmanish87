@@ -1,0 +1,14 @@
+{
+  "stats": {
+    "dark": "https://github-readme-stats-zeta-sepia-19.vercel.app/api?username=Mandyalmanish87&custom_title=GitHub%20activity&show_icons=true&bg_color=06120A&title_color=D4FCDC&text_color=B9F8C4&icon_color=C3FACD&border_color=0C2313&border_radius=16",
+    "light": "https://github-readme-stats-zeta-sepia-19.vercel.app/api?username=Mandyalmanish87&custom_title=GitHub%20activity&show_icons=true&bg_color=F5FFF5&title_color=49985A&text_color=2B7A41&icon_color=AEDFB9&border_color=E6F8E8&border_radius=16"
+  },
+  "langs": {
+    "dark": "https://github-readme-stats-zeta-sepia-19.vercel.app/api/top-langs/?username=Mandyalmanish87&layout=compact&bg_color=06120A&title_color=D4FCDC&text_color=B9F8C4&border_color=0C2313&border_radius=16",
+    "light": "https://github-readme-stats-zeta-sepia-19.vercel.app/api/top-langs/?username=Mandyalmanish87&layout=compact&bg_color=F5FFF5&title_color=49985A&text_color=2B7A41&border_color=E6F8E8&border_radius=16"
+  },
+  "streak": {
+    "dark": "https://github-readme-streak-stats-eight.vercel.app/?user=Mandyalmanish87&background=06120A&border=0C2313&stroke=0C2313&ring=C3FACD&fire=B9F8C4&currStreakNum=E5FFEB&sideNums=E5FFEB&currStreakLabel=D4FCDC&sideLabels=4FCE72&dates=4FCE72&border_radius=16",
+    "light": "https://github-readme-streak-stats-eight.vercel.app/?user=Mandyalmanish87&background=F5FFF5&border=E6F8E8&stroke=E6F8E8&ring=AEDFB9&fire=49985A&currStreakNum=164D26&sideNums=164D26&currStreakLabel=49985A&sideLabels=2B7A41&dates=469556&border_radius=16"
+  }
+}

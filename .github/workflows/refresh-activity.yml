@@ -1,0 +1,27 @@
+name: Refresh animated activity cards
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh cards
+        run: python3 scripts/animate_activity.py
+      - name: Commit updated cards
+        run: |
+          git add -- assets/activity-*-v17-*.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh animated activity cards"
+          git push

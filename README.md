@@ -64,26 +64,28 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 
 <br /><br />
 
+<!-- Activity cards refresh daily through .github/workflows/refresh-activity.yml. -->
+
 <table>
 <tr>
 <td width="50%" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-zeta-sepia-19.vercel.app/api?username=Mandyalmanish87&amp;custom_title=GitHub%20activity&amp;show_icons=true&amp;bg_color=06120A&amp;title_color=D4FCDC&amp;text_color=B9F8C4&amp;icon_color=C3FACD&amp;border_color=0C2313&amp;border_radius=16" />
-  <img src="https://github-readme-stats-zeta-sepia-19.vercel.app/api?username=Mandyalmanish87&amp;custom_title=GitHub%20activity&amp;show_icons=true&amp;bg_color=F5FFF5&amp;title_color=49985A&amp;text_color=2B7A41&amp;icon_color=AEDFB9&amp;border_color=E6F8E8&amp;border_radius=16" alt="GitHub statistics" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-stats-v17-dark.svg" />
+  <img src="./assets/activity-stats-v17-light.svg" alt="GitHub statistics" width="100%" />
 </picture>
 </td>
 <td width="50%" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-zeta-sepia-19.vercel.app/api/top-langs/?username=Mandyalmanish87&amp;layout=compact&amp;bg_color=06120A&amp;title_color=D4FCDC&amp;text_color=B9F8C4&amp;border_color=0C2313&amp;border_radius=16" />
-  <img src="https://github-readme-stats-zeta-sepia-19.vercel.app/api/top-langs/?username=Mandyalmanish87&amp;layout=compact&amp;bg_color=F5FFF5&amp;title_color=49985A&amp;text_color=2B7A41&amp;border_color=E6F8E8&amp;border_radius=16" alt="Top languages in public repositories" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-langs-v17-dark.svg" />
+  <img src="./assets/activity-langs-v17-light.svg" alt="Top languages in public repositories" width="100%" />
 </picture>
 </td>
 </tr>
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=Mandyalmanish87&amp;background=06120A&amp;border=0C2313&amp;stroke=0C2313&amp;ring=C3FACD&amp;fire=B9F8C4&amp;currStreakNum=E5FFEB&amp;sideNums=E5FFEB&amp;currStreakLabel=D4FCDC&amp;sideLabels=4FCE72&amp;dates=4FCE72&amp;border_radius=16" />
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Mandyalmanish87&amp;background=F5FFF5&amp;border=E6F8E8&amp;stroke=E6F8E8&amp;ring=AEDFB9&amp;fire=49985A&amp;currStreakNum=164D26&amp;sideNums=164D26&amp;currStreakLabel=49985A&amp;sideLabels=2B7A41&amp;dates=469556&amp;border_radius=16" alt="GitHub contribution streak" width="70%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-streak-v17-dark.svg" />
+  <img src="./assets/activity-streak-v17-light.svg" alt="GitHub contribution streak" width="70%" />
 </picture>
 
 </div>
@@ -100,16 +102,16 @@ I'm learning **C++**, **Python**, data structures and algorithms, AI/ML and soft
 <a href="https://github.com/Mandyalmanish87">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-v6-dark.svg" />
-  <img src="./assets/connect-github-v6-light.svg" alt="GitHub" width="260" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-v18-dark.svg" />
+  <img src="./assets/connect-github-v18-light.svg" alt="GitHub" width="260" />
 </picture>
 
 </a>
 <a href="mailto:mandyalmanish87@gmail.com">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-v6-dark.svg" />
-  <img src="./assets/connect-email-v6-light.svg" alt="Email" width="260" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-v18-dark.svg" />
+  <img src="./assets/connect-email-v18-light.svg" alt="Email" width="260" />
 </picture>
 
 </a>
